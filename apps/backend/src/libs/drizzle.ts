@@ -12,7 +12,7 @@ const pool = new Pool({
 export const db = drizzle(pool);
 
 // Function to test DB connection
-export const testDBConnection = async () => {
+export const isDBConnected = async () => {
   try {
     const res = await pool.query('SELECT NOW()');
 
